@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.premid.app/metadata/1.17",
+  "apiVersion": 1,
+  "author": {
+    "name": "sidpi",
+    "id": "582205399705321474"
+  },
+  "service": "Lorefelt",
+  "description": {
+    "en": "Lorefelt is a community archive for memorable video game dialogue, personal reflections, and mood-based discovery."
+  },
+  "url": "lore.sidcandev.in",
+  "regExp": "^https?[:][/][/](www[.])?lore[.]sidcandev[.]in[/]",
+  "version": "1.0.0",
+  "logo": "https://post.lapius7.com/i/3fe7220a-dde2-4a04-a92b-8efaa625177c/GTd7X8BaQtBk5ucu.png",
+  "thumbnail": "https://raw.githubusercontent.com/sidpi/lorefelt/main/docs/screenshots/home-desktop.png",
+  "color": "#3CFFD0",
+  "category": "games",
+  "tags": [
+    "gaming",
+    "quotes",
+    "dialogue",
+    "video-games",
+    "archive"
+  ]
+}
